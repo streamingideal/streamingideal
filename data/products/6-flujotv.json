@@ -1,0 +1,10 @@
+{
+        "id": 6,
+        "name": "Plan Magis",
+        "usdPrice": 3.50,
+        "imgUrl": "https://i.imgur.com/nr36r2X.jpeg",
+        "description": "(Precio x 30 dias)",
+        "stock": true,
+        "productType": "streaming",
+        "suggestions": []
+}

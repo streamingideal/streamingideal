@@ -1,0 +1,10 @@
+{
+        "id": 9,
+        "name": "Plan Musical",
+        "usdPrice": 5,
+        "imgUrl": "https://i.imgur.com/u2ohCQ8.jpeg",
+        "description": "(Precios x 30 dias)",
+        "stock": true,
+        "productType": "streaming",
+        "suggestions": [] 
+}

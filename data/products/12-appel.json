@@ -1,0 +1,10 @@
+{
+        "id": 12,
+        "name": "Plan Manzana",
+        "usdPrice": 3.5,
+        "imgUrl": "https://i.imgur.com/GPrvCB2.jpeg",
+        "description": "(Precios x 30 dias - Solo TV)",
+        "stock": true,
+        "productType": "streaming",
+        "suggestions": [] 
+}
