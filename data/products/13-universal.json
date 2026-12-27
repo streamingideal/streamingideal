@@ -2,7 +2,7 @@
         "id": 13,
         "name": "Plan Universal",
         "usdPrice": 2.5,
-        "imgUrl": "",
+        "imgUrl": "https://i.imgur.com/7m7Svv9.jpeg",
         "description": "(Precios x 30 dias)",
         "stock": true,
         "productType": "streaming",
