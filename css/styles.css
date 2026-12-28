@@ -46,11 +46,12 @@ body {
     padding: 20px;
 }
 #splash-screen .splash-image-container {
-    width: 100%;
-    max-width: 620px;
+    width: auto;
+    max-width: 420px;
+    max-height: 78vh;
     text-align: center;
     position: relative;
-    border-radius: 22px;
+    border-radius: 20px;
     overflow: hidden;
     border: 1px solid var(--border-subtle);
     box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
@@ -58,20 +59,21 @@ body {
 #splash-screen img {
     display: block;
     width: 100%;
-    height: auto;
+    max-height: 78vh;
+    object-fit: contain;
 }
 .close-splash {
     position: absolute;
-    top: 14px;
-    right: 14px;
+    top: 12px;
+    right: 12px;
     background-color: rgba(7, 13, 25, 0.72);
     color: var(--text-primary);
     border: 1px solid var(--border-subtle);
     cursor: pointer;
-    font-size: 1.15em;
+    font-size: 1.1em;
     border-radius: 50%;
-    width: 42px;
-    height: 42px;
+    width: 38px;
+    height: 38px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -86,53 +88,23 @@ body {
 
 /* Encabezado */
 .header {
-    position: relative;
-    background-image:
-        linear-gradient(180deg, rgba(7, 13, 25, 0.62) 0%, rgba(7, 13, 25, 0.94) 100%),
-        url('https://i.imgur.com/4YCns7S.jpeg');
+    background-image: url('https://i.imgur.com/4YCns7S.jpeg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    background-color: #070d19;
     color: var(--text-primary);
-    padding: 44px 20px 38px;
+    padding: 1em 0;
     text-align: center;
+    position: relative;
     border-bottom: 1px solid var(--border-subtle);
-}
-.header-overlay {
-    max-width: 720px;
-    margin: 0 auto;
-}
-.brand-badge {
-    display: inline-block;
-    padding: 5px 14px;
-    border-radius: 999px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 0.76rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent-gold);
-    background: rgba(245, 185, 66, 0.12);
-    border: 1px solid rgba(245, 185, 66, 0.35);
-    margin-bottom: 10px;
-}
-.header h1 {
-    margin: 0;
-    font-family: 'Poppins', 'Inter', sans-serif;
-    font-size: clamp(1.7rem, 4vw, 2.4rem);
-    font-weight: 700;
-    letter-spacing: -0.02em;
-}
-.header p {
-    margin: 8px 0 0;
-    color: var(--text-secondary);
-    font-size: 0.98rem;
 }
 
 /* Buscador */
 .search-bar {
     width: 92%;
     max-width: 520px;
-    margin: -22px auto 18px;
+    margin: 20px auto 18px;
     position: relative;
     display: flex;
     align-items: center;
@@ -321,20 +293,18 @@ body {
 
 /* Pie de página */
 .footer {
-    position: relative;
-    background-image:
-        linear-gradient(180deg, rgba(7, 13, 25, 0.9) 0%, rgba(4, 8, 16, 0.97) 100%),
-        url('https://i.imgur.com/a1LY5Tz.jpeg');
+    background-image: url('https://i.imgur.com/a1LY5Tz.jpeg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    color: var(--text-secondary);
+    background-color: #070d19;
+    color: var(--text-primary);
     text-align: center;
-    padding: 28px 20px;
+    padding: 24px 20px;
     margin-top: 32px;
     border-top: 1px solid var(--border-subtle);
 }
-.footer-inner p {
+.footer p {
     margin: 4px 0;
     font-size: 0.88rem;
 }
@@ -825,6 +795,9 @@ body {
 }
 
 @media (max-width: 768px) {
+    #splash-screen .splash-image-container {
+        max-width: 340px;
+    }
     .modal-content {
         margin: 12% auto;
         padding: 20px;
