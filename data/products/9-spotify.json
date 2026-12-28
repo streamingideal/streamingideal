@@ -1,7 +1,7 @@
 {
         "id": 9,
         "name": "Plan Musical",
-        "usdPrice": 5,
+        "usdPrice": 3.5,
         "imgUrl": "https://i.imgur.com/u2ohCQ8.jpeg",
         "description": "(Precios x 30 dias)",
         "stock": true,
