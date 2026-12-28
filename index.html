@@ -156,4 +156,27 @@
 
     <div id="pricing-modal" class="modal">
         <div class="modal-content">
-            <span
+            <span class="close-button" onclick="window.closePricingModal()">&times;</span>
+            <h2 id="pricing-modal-title">Selecciona el saldo de tu Giftcard</h2>
+            <p id="pricing-modal-product-name"></p>
+            <div id="pricing-options-container" class="pricing-options-container"></div>
+            <div id="selected-price-info" style="margin-top: 20px;"></div>
+            <div class="pricing-buttons">
+                <button id="add-to-cart-selected-price" class="add-to-cart-button" disabled>Añadir al Carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="product-details-modal" class="modal product-details-modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="window.closeProductDetailsModal()">&times;</span>
+            <h2 id="details-product-name"></h2>
+            <img id="details-product-img" src="" alt="Imagen del producto">
+            <p id="details-product-description"></p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+    <script src="js/script.js?v=7"></script>
+</body>
+</html>
