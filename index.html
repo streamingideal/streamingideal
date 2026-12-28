@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Streaming Ideal - Tienda online.</title>
+    <title>Streaming Ideal - Tienda online</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css?v=6">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css?v=7">
 </head>
 <body>
     <div id="splash-screen">
         <div class="splash-image-container">
             <img src="https://image.tmdb.org/t/p/original/lD5kxwP2FjtHxYnEAGkVbCaUFkd.jpg" alt="Imagen de Bienvenida">
-            <button class="close-splash" onclick="window.closeSplashScreen()">
+            <button class="close-splash" onclick="window.closeSplashScreen()" aria-label="Cerrar bienvenida">
                 <i class="fas fa-times"></i>
             </button>
         </div>
@@ -23,8 +23,11 @@
     <div id="notification-message"></div>
 
     <header class="header">
-        <h1>ㅤ</h1>
-        <p>ㅤ</p>
+        <div class="header-overlay">
+            <span class="brand-badge">Streaming Ideal</span>
+            <h1>Catálogo Digital</h1>
+            <p>Cuentas, suscripciones y giftcards al instante</p>
+        </div>
         <a href="#" class="fixed-button cart-button" id="cart-button" onclick="window.showCart()">
             <i class="fas fa-shopping-cart"></i> Carrito (<span id="cart-count">0</span>)
         </a>
@@ -47,9 +50,11 @@
     </main>
 
     <footer class="footer">
-        <p>2025 - Streaming Ideal &copy;</p>
-        <p>Web creada por: Streaming Ideal &copy;</p>
-        <p>Todos los derechos reservados.</p>
+        <div class="footer-inner">
+            <p>2025 - Streaming Ideal &copy;</p>
+            <p>Web creada por: Streaming Ideal &copy;</p>
+            <p>Todos los derechos reservados.</p>
+        </div>
         <a href="#" class="fixed-button movies-button invisible" id="movies-button" onclick="window.showMoviesCatalog()">
             <i class="fas fa-film"></i> Qué ver
         </a>
@@ -67,7 +72,7 @@
                 <button id="clear-cart-button" onclick="window.clearCart()" disabled>Vaciar Carrito</button>
                 <button class="cart-payment-button" id="select-payment-button" onclick="window.togglePaymentMethods()" disabled>Proceder</button>
                 <a id="whatsapp-button" href="#" target="_blank" class="disabled">
-                    <i class="fab fa-whatsapp"></i>ㅤContinuar
+                    <i class="fab fa-whatsapp"></i> Continuar
                 </a>
             </div>
         </div>
@@ -91,7 +96,7 @@
     <div id="payment-methods-modal" class="modal payment-methods-modal">
         <div class="modal-content">
             <span class="close-button" onclick="window.closePaymentMethods()">&times;</span>
-            <h2>Métodos</h2>
+            <h2>Métodos de pago</h2>
             <div class="payment-methods-container">
                 <div class="payment-method-card payment-card-mobile" data-method="Pago Móvil" onclick="window.selectPaymentMethod(this)">
                     <i class="fas fa-mobile-alt"></i>
@@ -123,8 +128,7 @@
             <h2 id="suggestions-title">Sugerencias</h2>
             <div class="carousel-container">
                 <button class="carousel-nav prev" onclick="window.changeSlide(-1)">&#10094;</button>
-                <div class="carousel-slides" id="suggestions-carousel-slides">
-                </div>
+                <div class="carousel-slides" id="suggestions-carousel-slides"></div>
                 <button class="carousel-nav next" onclick="window.changeSlide(1)">&#10095;</button>
             </div>
         </div>
@@ -152,27 +156,4 @@
 
     <div id="pricing-modal" class="modal">
         <div class="modal-content">
-            <span class="close-button" onclick="window.closePricingModal()">&times;</span>
-            <h2 id="pricing-modal-title">Selecciona el saldo de tu Giftcard</h2>
-            <p id="pricing-modal-product-name"></p>
-            <div id="pricing-options-container" class="pricing-options-container"></div>
-            <div id="selected-price-info" style="margin-top: 20px;"></div>
-            <div class="pricing-buttons">
-                <button id="add-to-cart-selected-price" class="add-to-cart-button" disabled>Añadir al Carrito</button>
-            </div>
-        </div>
-    </div>
-
-    <div id="product-details-modal" class="modal">
-        <div class="modal-content">
-            <span class="close-button" onclick="window.closeProductDetailsModal()">&times;</span>
-            <h2 id="details-product-name"></h2>
-            <img id="details-product-img" src="" alt="Imagen del producto">
-            <p id="details-product-description"></p>
-        </div>
-    </div>
-
-    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
-    <script src="js/script.js?v=6"></script>
-</body>
-</html>
+            <span
